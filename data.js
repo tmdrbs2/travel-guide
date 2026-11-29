@@ -324,6 +324,68 @@ window.DATA = {
     }
   ],
   "cities": {
+    "kyoto": {
+      "name": "교토",
+      "center": [
+        35.0116,
+        135.7681
+      ],
+      "zoom": 13,
+      "info": [
+        {
+          "title": "교토 지하철·란덴 1일권 가격·교환 방법과 아라시야마 가는 법",
+          "url": "https://blog.naver.com/gilbomm/224484078446"
+        },
+        {
+          "title": "교토 기모노 대여 예약 방법, 기요미즈데라·기온 한국어·헤어 비교",
+          "url": "https://blog.naver.com/gilbomm/224482785227"
+        }
+      ],
+      "food": [
+        {
+          "title": "교토 가와라마치·기온 맛집 TOP5",
+          "url": "https://blog.naver.com/gilbomm/224453562591",
+          "lat": 35.005,
+          "lng": 135.768
+        }
+      ],
+      "hotel": [
+        {
+          "title": "미야코 호텔 교토 하치조 (hotelId 737157)",
+          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=263680"
+        },
+        {
+          "title": "힐튼 교토 (hotelId 107955554)",
+          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=55527408"
+        },
+        {
+          "title": "하얏트 리젠시 교토",
+          "url": "https://3ha.in/r/889976",
+          "lat": 34.9878,
+          "lng": 135.7718
+        },
+        {
+          "title": "더 리츠칼튼 교토",
+          "url": "https://3ha.in/r/824191",
+          "lat": 35.012,
+          "lng": 135.771
+        },
+        {
+          "title": "미츠이 가든 호텔 교토 산조 프리미어",
+          "url": "https://3ha.in/r/761008",
+          "lat": 35.008315,
+          "lng": 135.761911
+        }
+      ],
+      "spot": [
+        {
+          "title": "사가노 도롱코 열차",
+          "url": "https://3ha.in/r/839593",
+          "lat": 35.017,
+          "lng": 135.676
+        }
+      ]
+    },
     "sapporo": {
       "name": "삿포로",
       "center": [
@@ -1398,64 +1460,6 @@ window.DATA = {
           "url": "https://3ha.in/r/767018",
           "lat": 48.861147,
           "lng": 2.338028
-        }
-      ]
-    },
-    "kyoto": {
-      "name": "교토",
-      "center": [
-        35.0116,
-        135.7681
-      ],
-      "zoom": 13,
-      "info": [
-        {
-          "title": "교토 지하철·란덴 1일권 가격·교환 방법과 아라시야마 가는 법",
-          "url": "https://blog.naver.com/gilbomm/224484078446"
-        },
-        {
-          "title": "교토 기모노 대여 예약 방법, 기요미즈데라·기온 한국어·헤어 비교",
-          "url": "https://blog.naver.com/gilbomm/224482785227"
-        }
-      ],
-      "food": [
-        {
-          "title": "교토 가와라마치·기온 맛집 TOP5",
-          "url": "https://blog.naver.com/gilbomm/224453562591",
-          "lat": 35.005,
-          "lng": 135.768
-        }
-      ],
-      "hotel": [
-        {
-          "title": "힐튼 교토 (hotelId 107955554)",
-          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=55527408"
-        },
-        {
-          "title": "하얏트 리젠시 교토",
-          "url": "https://3ha.in/r/889976",
-          "lat": 34.9878,
-          "lng": 135.7718
-        },
-        {
-          "title": "더 리츠칼튼 교토",
-          "url": "https://3ha.in/r/824191",
-          "lat": 35.012,
-          "lng": 135.771
-        },
-        {
-          "title": "미츠이 가든 호텔 교토 산조 프리미어",
-          "url": "https://3ha.in/r/761008",
-          "lat": 35.008315,
-          "lng": 135.761911
-        }
-      ],
-      "spot": [
-        {
-          "title": "사가노 도롱코 열차",
-          "url": "https://3ha.in/r/839593",
-          "lat": 35.017,
-          "lng": 135.676
         }
       ]
     },
