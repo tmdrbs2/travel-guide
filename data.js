@@ -393,6 +393,10 @@ window.DATA = {
       ],
       "hotel": [
         {
+          "title": "콘래드 도쿄",
+          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=69184"
+        },
+        {
           "title": "하얏트 리젠시 도쿄",
           "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=2755",
           "lat": 35.690712,
