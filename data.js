@@ -324,6 +324,60 @@ window.DATA = {
     }
   ],
   "cities": {
+    "barcelona": {
+      "name": "바르셀로나",
+      "center": [
+        41.3874,
+        2.1686
+      ],
+      "zoom": 13,
+      "info": [
+        {
+          "title": "바르셀로나 공항에서 시내 가는 법, 에어로버스·메트로 정리",
+          "url": "https://blog.naver.com/gilbomm/224464153797"
+        }
+      ],
+      "food": [
+        {
+          "title": "고딕지구·보른 맛집 TOP5",
+          "url": "https://blog.naver.com/gilbomm/224459744048",
+          "lat": 41.3825,
+          "lng": 2.1769
+        }
+      ],
+      "hotel": [
+        {
+          "title": "호텔 아츠 바르셀로나",
+          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=149803",
+          "lat": 41.3855,
+          "lng": 2.1971
+        },
+        {
+          "title": "호텔 레지나 바르셀로나",
+          "url": "https://3ha.in/r/763510",
+          "lat": 41.385902,
+          "lng": 2.168192
+        }
+      ],
+      "spot": [
+        {
+          "title": "바르셀로나 카사 바트요 입장권 (6402)",
+          "url": "https://3ha.in/r/985218"
+        },
+        {
+          "title": "구엘공원 입장권",
+          "url": "https://3ha.in/r/823854",
+          "lat": 41.4145,
+          "lng": 2.1527
+        },
+        {
+          "title": "사그라다 파밀리아 입장권",
+          "url": "https://3ha.in/r/767086",
+          "lat": 41.403505,
+          "lng": 2.174428
+        }
+      ]
+    },
     "osaka": {
       "name": "오사카",
       "center": [
@@ -1877,56 +1931,6 @@ window.DATA = {
         {
           "title": "암스테르담 국립미술관 입장권·운하 크루즈 통합권",
           "url": "https://3ha.in/r/888688"
-        }
-      ]
-    },
-    "barcelona": {
-      "name": "바르셀로나",
-      "center": [
-        41.3874,
-        2.1686
-      ],
-      "zoom": 13,
-      "info": [
-        {
-          "title": "바르셀로나 공항에서 시내 가는 법, 에어로버스·메트로 정리",
-          "url": "https://blog.naver.com/gilbomm/224464153797"
-        }
-      ],
-      "food": [
-        {
-          "title": "고딕지구·보른 맛집 TOP5",
-          "url": "https://blog.naver.com/gilbomm/224459744048",
-          "lat": 41.3825,
-          "lng": 2.1769
-        }
-      ],
-      "hotel": [
-        {
-          "title": "호텔 아츠 바르셀로나",
-          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=149803",
-          "lat": 41.3855,
-          "lng": 2.1971
-        },
-        {
-          "title": "호텔 레지나 바르셀로나",
-          "url": "https://3ha.in/r/763510",
-          "lat": 41.385902,
-          "lng": 2.168192
-        }
-      ],
-      "spot": [
-        {
-          "title": "구엘공원 입장권",
-          "url": "https://3ha.in/r/823854",
-          "lat": 41.4145,
-          "lng": 2.1527
-        },
-        {
-          "title": "사그라다 파밀리아 입장권",
-          "url": "https://3ha.in/r/767086",
-          "lat": 41.403505,
-          "lng": 2.174428
         }
       ]
     },
