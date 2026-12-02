@@ -324,6 +324,66 @@ window.DATA = {
     }
   ],
   "cities": {
+    "newyork": {
+      "name": "뉴욕",
+      "center": [
+        40.758,
+        -73.9855
+      ],
+      "zoom": 13,
+      "info": [],
+      "food": [],
+      "hotel": [
+        {
+          "title": "더 세인트 레지스 뉴욕",
+          "url": "https://3ha.in/r/889978",
+          "lat": 40.7615,
+          "lng": -73.9739
+        },
+        {
+          "title": "더 플라자 뉴욕",
+          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=3018399",
+          "lat": 40.7646,
+          "lng": -73.9744
+        },
+        {
+          "title": "뉴욕 메리어트 마르퀴스",
+          "url": "https://3ha.in/r/780389",
+          "lat": 40.758597,
+          "lng": -73.986193
+        },
+        {
+          "title": "쉐라톤 뉴욕 타임스 스퀘어",
+          "url": "https://3ha.in/r/762076",
+          "lat": 40.762379,
+          "lng": -73.981451
+        }
+      ],
+      "spot": [
+        {
+          "title": "뉴욕 써밋 원 밴더빌트 전망대 입장권 (액티비티 67536)",
+          "url": "https://3ha.in/r/991798"
+        },
+        {
+          "title": "엠파이어 스테이트 빌딩 전망대 입장권",
+          "url": "https://blog.naver.com/gilbomm/224459956647",
+          "lat": 40.7484,
+          "lng": -73.9857
+        },
+        {
+          "title": "자유의 여신상 페리",
+          "url": "https://3ha.in/r/836237",
+          "lat": 40.6892,
+          "lng": -74.0445
+        },
+        {
+          "title": "탑 오브 더 락 입장권",
+          "url": "https://3ha.in/r/824072",
+          "lat": 40.7593,
+          "lng": -73.9794
+        }
+      ]
+    },
     "fukuoka": {
       "name": "후쿠오카",
       "center": [
@@ -1669,62 +1729,6 @@ window.DATA = {
         }
       ],
       "spot": []
-    },
-    "newyork": {
-      "name": "뉴욕",
-      "center": [
-        40.758,
-        -73.9855
-      ],
-      "zoom": 13,
-      "info": [],
-      "food": [],
-      "hotel": [
-        {
-          "title": "더 세인트 레지스 뉴욕",
-          "url": "https://3ha.in/r/889978",
-          "lat": 40.7615,
-          "lng": -73.9739
-        },
-        {
-          "title": "더 플라자 뉴욕",
-          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=3018399",
-          "lat": 40.7646,
-          "lng": -73.9744
-        },
-        {
-          "title": "뉴욕 메리어트 마르퀴스",
-          "url": "https://3ha.in/r/780389",
-          "lat": 40.758597,
-          "lng": -73.986193
-        },
-        {
-          "title": "쉐라톤 뉴욕 타임스 스퀘어",
-          "url": "https://3ha.in/r/762076",
-          "lat": 40.762379,
-          "lng": -73.981451
-        }
-      ],
-      "spot": [
-        {
-          "title": "엠파이어 스테이트 빌딩 전망대 입장권",
-          "url": "https://blog.naver.com/gilbomm/224459956647",
-          "lat": 40.7484,
-          "lng": -73.9857
-        },
-        {
-          "title": "자유의 여신상 페리",
-          "url": "https://3ha.in/r/836237",
-          "lat": 40.6892,
-          "lng": -74.0445
-        },
-        {
-          "title": "탑 오브 더 락 입장권",
-          "url": "https://3ha.in/r/824072",
-          "lat": 40.7593,
-          "lng": -73.9794
-        }
-      ]
     },
     "bali": {
       "name": "발리",
