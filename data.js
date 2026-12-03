@@ -324,6 +324,48 @@ window.DATA = {
     }
   ],
   "cities": {
+    "hanoi": {
+      "name": "하노이",
+      "center": [
+        21.0285,
+        105.8542
+      ],
+      "zoom": 13,
+      "info": [
+        {
+          "title": "하노이 노이바이 공항에서 시내 가는 법, 버스·택시·픽업 정리",
+          "url": "https://blog.naver.com/gilbomm/224464066655"
+        }
+      ],
+      "food": [
+        {
+          "title": "하노이 구시가지 맛집 TOP5",
+          "url": "https://blog.naver.com/gilbomm/224444542145",
+          "lat": 21.034,
+          "lng": 105.85
+        }
+      ],
+      "hotel": [
+        {
+          "title": "롯데호텔 하노이",
+          "url": "https://3ha.in/r/795305",
+          "lat": 21.032168,
+          "lng": 105.812493
+        },
+        {
+          "title": "소피텔 레전드 메트로폴 하노이",
+          "url": "https://3ha.in/r/763569",
+          "lat": 21.025488,
+          "lng": 105.855978
+        }
+      ],
+      "spot": [
+        {
+          "title": "한국어 가이드 - 한국어 하롱베이 일일 크루즈 투어 (한국어 가이드) (145733)",
+          "url": "https://3ha.in/r/1000197"
+        }
+      ]
+    },
     "hongkong": {
       "name": "홍콩",
       "center": [
@@ -2051,43 +2093,6 @@ window.DATA = {
           "lng": 107.989071
         }
       ]
-    },
-    "hanoi": {
-      "name": "하노이",
-      "center": [
-        21.0285,
-        105.8542
-      ],
-      "zoom": 13,
-      "info": [
-        {
-          "title": "하노이 노이바이 공항에서 시내 가는 법, 버스·택시·픽업 정리",
-          "url": "https://blog.naver.com/gilbomm/224464066655"
-        }
-      ],
-      "food": [
-        {
-          "title": "하노이 구시가지 맛집 TOP5",
-          "url": "https://blog.naver.com/gilbomm/224444542145",
-          "lat": 21.034,
-          "lng": 105.85
-        }
-      ],
-      "hotel": [
-        {
-          "title": "롯데호텔 하노이",
-          "url": "https://3ha.in/r/795305",
-          "lat": 21.032168,
-          "lng": 105.812493
-        },
-        {
-          "title": "소피텔 레전드 메트로폴 하노이",
-          "url": "https://3ha.in/r/763569",
-          "lat": 21.025488,
-          "lng": 105.855978
-        }
-      ],
-      "spot": []
     },
     "istanbul": {
       "name": "이스탄불",
