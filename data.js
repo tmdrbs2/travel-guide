@@ -324,6 +324,43 @@ window.DATA = {
     }
   ],
   "cities": {
+    "okinawa": {
+      "name": "오키나와",
+      "center": [
+        26.3344,
+        127.8056
+      ],
+      "zoom": 10,
+      "info": [
+        {
+          "title": "오키나와 유이레일 이용법, 1일권·OKICA·시각표",
+          "url": "https://blog.naver.com/gilbomm/224487624200"
+        }
+      ],
+      "food": [],
+      "hotel": [
+        {
+          "title": "힐튼 오키나와 차탄 리조트",
+          "url": "https://3ha.in/r/762032",
+          "lat": 26.318669,
+          "lng": 127.75485
+        }
+      ],
+      "spot": [
+        {
+          "title": "오키나와 푸른동굴 스노클링 체험 3곳 비교",
+          "url": "https://3ha.in/r/1006276",
+          "lat": 26.4426,
+          "lng": 127.7735
+        },
+        {
+          "title": "츄라우미 수족관",
+          "url": "https://3ha.in/r/839142",
+          "lat": 26.6942,
+          "lng": 127.8779
+        }
+      ]
+    },
     "taipei": {
       "name": "타이베이",
       "center": [
@@ -1620,37 +1657,6 @@ window.DATA = {
           "url": "https://3ha.in/r/823611",
           "lat": 51.5033,
           "lng": -0.1196
-        }
-      ]
-    },
-    "okinawa": {
-      "name": "오키나와",
-      "center": [
-        26.3344,
-        127.8056
-      ],
-      "zoom": 10,
-      "info": [
-        {
-          "title": "오키나와 유이레일 이용법, 1일권·OKICA·시각표",
-          "url": "https://blog.naver.com/gilbomm/224487624200"
-        }
-      ],
-      "food": [],
-      "hotel": [
-        {
-          "title": "힐튼 오키나와 차탄 리조트",
-          "url": "https://3ha.in/r/762032",
-          "lat": 26.318669,
-          "lng": 127.75485
-        }
-      ],
-      "spot": [
-        {
-          "title": "츄라우미 수족관",
-          "url": "https://3ha.in/r/839142",
-          "lat": 26.6942,
-          "lng": 127.8779
         }
       ]
     },
