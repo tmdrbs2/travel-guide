@@ -324,6 +324,57 @@ window.DATA = {
     }
   ],
   "cities": {
+    "okinawa": {
+      "name": "오키나와",
+      "center": [
+        26.3344,
+        127.8056
+      ],
+      "zoom": 10,
+      "info": [
+        {
+          "title": "오키나와 렌터카 빌리는 법, 국제면허·공항 셔틀·ETC·반납",
+          "url": "https://blog.naver.com/gilbomm/224504615830"
+        },
+        {
+          "title": "오키나와 유이레일 이용법, 1일권·OKICA·시각표",
+          "url": "https://blog.naver.com/gilbomm/224487624200"
+        }
+      ],
+      "food": [],
+      "hotel": [
+        {
+          "title": "베셀 호텔 캄파나 오키나와 (705561)",
+          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=583663"
+        },
+        {
+          "title": "힐튼 오키나와 차탄 리조트",
+          "url": "https://3ha.in/r/762032",
+          "lat": 26.318669,
+          "lng": 127.75485
+        }
+      ],
+      "spot": [
+        {
+          "title": "오키나와 월드 교쿠센도",
+          "url": "https://3ha.in/r/1012882",
+          "lat": 26.1404807,
+          "lng": 127.7489447
+        },
+        {
+          "title": "오키나와 푸른동굴 스노클링 체험 3곳 비교",
+          "url": "https://3ha.in/r/1006276",
+          "lat": 26.4426,
+          "lng": 127.7735
+        },
+        {
+          "title": "츄라우미 수족관",
+          "url": "https://3ha.in/r/839142",
+          "lat": 26.6942,
+          "lng": 127.8779
+        }
+      ]
+    },
     "osaka": {
       "name": "오사카",
       "center": [
@@ -461,53 +512,6 @@ window.DATA = {
           "url": "https://3ha.in/r/756956",
           "lat": 34.665639,
           "lng": 135.432453
-        }
-      ]
-    },
-    "okinawa": {
-      "name": "오키나와",
-      "center": [
-        26.3344,
-        127.8056
-      ],
-      "zoom": 10,
-      "info": [
-        {
-          "title": "오키나와 유이레일 이용법, 1일권·OKICA·시각표",
-          "url": "https://blog.naver.com/gilbomm/224487624200"
-        }
-      ],
-      "food": [],
-      "hotel": [
-        {
-          "title": "베셀 호텔 캄파나 오키나와 (705561)",
-          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=583663"
-        },
-        {
-          "title": "힐튼 오키나와 차탄 리조트",
-          "url": "https://3ha.in/r/762032",
-          "lat": 26.318669,
-          "lng": 127.75485
-        }
-      ],
-      "spot": [
-        {
-          "title": "오키나와 월드 교쿠센도",
-          "url": "https://3ha.in/r/1012882",
-          "lat": 26.1404807,
-          "lng": 127.7489447
-        },
-        {
-          "title": "오키나와 푸른동굴 스노클링 체험 3곳 비교",
-          "url": "https://3ha.in/r/1006276",
-          "lat": 26.4426,
-          "lng": 127.7735
-        },
-        {
-          "title": "츄라우미 수족관",
-          "url": "https://3ha.in/r/839142",
-          "lat": 26.6942,
-          "lng": 127.8779
         }
       ]
     },
