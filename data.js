@@ -375,6 +375,12 @@ window.DATA = {
       ],
       "hotel": [
         {
+          "title": "리젠트 타이베이",
+          "url": "https://blog.naver.com/gilbomm/224505590717",
+          "lat": 25.054292,
+          "lng": 121.524292
+        },
+        {
           "title": "W 타이베이",
           "url": "https://3ha.in/r/1006270",
           "lat": 25.0408632,
