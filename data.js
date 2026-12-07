@@ -381,6 +381,10 @@ window.DATA = {
       ],
       "hotel": [
         {
+          "title": "도큐 스테이 오사카 혼마치 (hotelId 44640804)",
+          "url": "https://3ha.in/r/1024095"
+        },
+        {
           "title": "쉐라톤 미야코 호텔 오사카",
           "url": "https://3ha.in/r/1012912",
           "lat": 34.6655034,
