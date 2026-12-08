@@ -356,6 +356,12 @@ window.DATA = {
       ],
       "spot": [
         {
+          "title": "DMM 카리유시 수족관 입장권",
+          "url": "https://3ha.in/r/1031455",
+          "lat": 26.156388,
+          "lng": 127.650678
+        },
+        {
           "title": "오키나와 북부 한국어 가이드 버스투어",
           "url": "https://blog.naver.com/gilbomm/224506611822"
         },
