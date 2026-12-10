@@ -324,6 +324,74 @@ window.DATA = {
     }
   ],
   "cities": {
+    "hanoi": {
+      "name": "하노이",
+      "center": [
+        21.0285,
+        105.8542
+      ],
+      "zoom": 13,
+      "info": [
+        {
+          "title": "하노이 노이바이 공항에서 시내 가는 법, 버스·택시·픽업 정리",
+          "url": "https://blog.naver.com/gilbomm/224464066655"
+        }
+      ],
+      "food": [
+        {
+          "title": "하노이 구시가지 맛집 TOP5",
+          "url": "https://blog.naver.com/gilbomm/224444542145",
+          "lat": 21.034,
+          "lng": 105.85
+        }
+      ],
+      "hotel": [
+        {
+          "title": "인터컨티넨탈 하노이 웨스트레이크",
+          "url": "https://3ha.in/r/1031462",
+          "lat": 21.0588067,
+          "lng": 105.8323596
+        },
+        {
+          "title": "라 시에스타 프리미엄 행 비 하노이 (33520498)",
+          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=10964"
+        },
+        {
+          "title": "롯데호텔 하노이",
+          "url": "https://3ha.in/r/795305",
+          "lat": 21.032168,
+          "lng": 105.812493
+        },
+        {
+          "title": "소피텔 레전드 메트로폴 하노이",
+          "url": "https://3ha.in/r/763569",
+          "lat": 21.025488,
+          "lng": 105.855978
+        }
+      ],
+      "spot": [
+        {
+          "title": "하노이 밧짱 도자기 체험",
+          "url": "https://3ha.in/r/1046480",
+          "lat": 21.0328,
+          "lng": 105.8502
+        },
+        {
+          "title": "하노이 탕롱 수상 인형극 관람권 (35653)",
+          "url": "https://3ha.in/r/1018195"
+        },
+        {
+          "title": "닌빈 짱안·항무아 한국어 가이드 투어",
+          "url": "https://3ha.in/r/1006295",
+          "lat": 20.2532,
+          "lng": 105.9179
+        },
+        {
+          "title": "한국어 가이드 - 한국어 하롱베이 일일 크루즈 투어 (한국어 가이드) (145733)",
+          "url": "https://3ha.in/r/1000197"
+        }
+      ]
+    },
     "tokyo": {
       "name": "도쿄",
       "center": [
@@ -1117,68 +1185,6 @@ window.DATA = {
           "url": "https://3ha.in/r/782428",
           "lat": 15.995857,
           "lng": 107.989071
-        }
-      ]
-    },
-    "hanoi": {
-      "name": "하노이",
-      "center": [
-        21.0285,
-        105.8542
-      ],
-      "zoom": 13,
-      "info": [
-        {
-          "title": "하노이 노이바이 공항에서 시내 가는 법, 버스·택시·픽업 정리",
-          "url": "https://blog.naver.com/gilbomm/224464066655"
-        }
-      ],
-      "food": [
-        {
-          "title": "하노이 구시가지 맛집 TOP5",
-          "url": "https://blog.naver.com/gilbomm/224444542145",
-          "lat": 21.034,
-          "lng": 105.85
-        }
-      ],
-      "hotel": [
-        {
-          "title": "인터컨티넨탈 하노이 웨스트레이크",
-          "url": "https://3ha.in/r/1031462",
-          "lat": 21.0588067,
-          "lng": 105.8323596
-        },
-        {
-          "title": "라 시에스타 프리미엄 행 비 하노이 (33520498)",
-          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=10964"
-        },
-        {
-          "title": "롯데호텔 하노이",
-          "url": "https://3ha.in/r/795305",
-          "lat": 21.032168,
-          "lng": 105.812493
-        },
-        {
-          "title": "소피텔 레전드 메트로폴 하노이",
-          "url": "https://3ha.in/r/763569",
-          "lat": 21.025488,
-          "lng": 105.855978
-        }
-      ],
-      "spot": [
-        {
-          "title": "하노이 탕롱 수상 인형극 관람권 (35653)",
-          "url": "https://3ha.in/r/1018195"
-        },
-        {
-          "title": "닌빈 짱안·항무아 한국어 가이드 투어",
-          "url": "https://3ha.in/r/1006295",
-          "lat": 20.2532,
-          "lng": 105.9179
-        },
-        {
-          "title": "한국어 가이드 - 한국어 하롱베이 일일 크루즈 투어 (한국어 가이드) (145733)",
-          "url": "https://3ha.in/r/1000197"
         }
       ]
     },
