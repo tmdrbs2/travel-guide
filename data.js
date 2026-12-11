@@ -324,6 +324,32 @@ window.DATA = {
     }
   ],
   "cities": {
+    "hoian": {
+      "name": "호이안",
+      "center": [
+        15.8801,
+        108.338
+      ],
+      "zoom": 13,
+      "info": [],
+      "food": [
+        {
+          "title": "호이안 올드타운 맛집 TOP5",
+          "url": "https://blog.naver.com/gilbomm/224512082931",
+          "lat": 15.8772,
+          "lng": 108.3285
+        }
+      ],
+      "hotel": [
+        {
+          "title": "아난타라 호이안 리조트",
+          "url": "https://3ha.in/r/823620",
+          "lat": 15.8773,
+          "lng": 108.3279
+        }
+      ],
+      "spot": []
+    },
     "sapporo": {
       "name": "삿포로",
       "center": [
@@ -2948,25 +2974,6 @@ window.DATA = {
           "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=84317",
           "lat": 11.9577,
           "lng": 121.9115
-        }
-      ],
-      "spot": []
-    },
-    "hoian": {
-      "name": "호이안",
-      "center": [
-        15.8801,
-        108.338
-      ],
-      "zoom": 13,
-      "info": [],
-      "food": [],
-      "hotel": [
-        {
-          "title": "아난타라 호이안 리조트",
-          "url": "https://3ha.in/r/823620",
-          "lat": 15.8773,
-          "lng": 108.3279
         }
       ],
       "spot": []
