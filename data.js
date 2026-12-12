@@ -333,6 +333,10 @@ window.DATA = {
       "zoom": 12,
       "info": [
         {
+          "title": "홍콩에서 마카오 가는 법",
+          "url": "https://blog.naver.com/gilbomm/224513048716"
+        },
+        {
           "title": "홍콩 옥토퍼스 카드 사는 법, 종류·충전·환불 한눈에",
           "url": "https://blog.naver.com/gilbomm/224459676685"
         },
