@@ -324,6 +324,178 @@ window.DATA = {
     }
   ],
   "cities": {
+    "osaka": {
+      "name": "오사카",
+      "center": [
+        34.6937,
+        135.5023
+      ],
+      "zoom": 12,
+      "info": [
+        {
+          "title": "오사카에서 나라 가는 법, 긴테쓰·JR·버스 요금 비교",
+          "url": "https://blog.naver.com/gilbomm/224509207965"
+        },
+        {
+          "title": "오사카에서 교토 가는 법, JR·한큐·케이한 시간·요금 비교",
+          "url": "https://blog.naver.com/gilbomm/224506581918"
+        },
+        {
+          "title": "간사이 공항에서 오사카·교토 가는 법, 하루카·라피트·버스 비교",
+          "url": "https://blog.naver.com/gilbomm/224473717344"
+        },
+        {
+          "title": "오사카 시내에서 유니버설 스튜디오 재팬 가는 법, JR·난바·버스",
+          "url": "https://blog.naver.com/gilbomm/224443806446"
+        },
+        {
+          "title": "간사이 공항 난바 라피트 티켓 예약, 좌석 지정·가격 안내",
+          "url": "https://blog.naver.com/gilbomm/224438563935"
+        },
+        {
+          "title": "오사카 주유패스 1일권·2일권 비교, 이용 가능 시설·교통 범위·사용법 총정리",
+          "url": "https://blog.naver.com/gilbomm/224431683297"
+        }
+      ],
+      "food": [
+        {
+          "title": "도톤보리 푸드투어·쿠킹클래스 비교",
+          "url": "https://blog.naver.com/gilbomm/224474212520",
+          "lat": 34.6687,
+          "lng": 135.5013
+        },
+        {
+          "title": "오사카 신세카이 맛집 TOP5",
+          "url": "https://blog.naver.com/gilbomm/224464163231",
+          "lat": 34.6525,
+          "lng": 135.5063
+        },
+        {
+          "title": "오사카 우메다 맛집 TOP5",
+          "url": "https://blog.naver.com/gilbomm/224453700982",
+          "lat": 34.7025,
+          "lng": 135.4959
+        },
+        {
+          "title": "도톤보리 맛집 TOP5",
+          "url": "https://blog.naver.com/gilbomm/224444558832",
+          "lat": 34.668533,
+          "lng": 135.503204
+        }
+      ],
+      "hotel": [
+        {
+          "title": "W 오사카",
+          "url": "https://3ha.in/r/1061718",
+          "lat": 34.6778348,
+          "lng": 135.5000826
+        },
+        {
+          "title": "카락사 호텔 그란데 신오사카 타워 (hotelId 38417216)",
+          "url": "https://3ha.in/r/1046507"
+        },
+        {
+          "title": "도큐 스테이 오사카 혼마치 (hotelId 44640804)",
+          "url": "https://3ha.in/r/1024095"
+        },
+        {
+          "title": "쉐라톤 미야코 호텔 오사카",
+          "url": "https://3ha.in/r/1012912",
+          "lat": 34.6655034,
+          "lng": 135.520326
+        },
+        {
+          "title": "인터컨티넨탈 오사카 바이 IHG",
+          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=445436"
+        },
+        {
+          "title": "리츠칼튼 오사카",
+          "url": "https://3ha.in/r/985247"
+        },
+        {
+          "title": "힐튼 오사카",
+          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=43099",
+          "lat": 34.699804,
+          "lng": 135.495207
+        },
+        {
+          "title": "세인트 레지스 오사카",
+          "url": "https://3ha.in/r/888716"
+        },
+        {
+          "title": "시타딘스 난바 오사카",
+          "url": "https://3ha.in/r/891578"
+        },
+        {
+          "title": "콘래드 오사카",
+          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=2190881",
+          "lat": 34.6933,
+          "lng": 135.4925
+        },
+        {
+          "title": "호텔 한큐 레스파이어 오사카",
+          "url": "https://3ha.in/r/795695",
+          "lat": 34.704587,
+          "lng": 135.496012
+        },
+        {
+          "title": "더 파크 프런트 호텔 앳 USJ",
+          "url": "https://3ha.in/r/782261",
+          "lat": 34.66776,
+          "lng": 135.437197
+        },
+        {
+          "title": "스위소텔 난카이 오사카",
+          "url": "https://3ha.in/r/780362",
+          "lat": 34.664168,
+          "lng": 135.501328
+        },
+        {
+          "title": "크로스 호텔 오사카",
+          "url": "https://3ha.in/r/756851",
+          "lat": 34.669705,
+          "lng": 135.500819
+        }
+      ],
+      "spot": [
+        {
+          "title": "오사카 덴포잔 대관람차 입장권",
+          "url": "https://3ha.in/r/1024075"
+        },
+        {
+          "title": "고베·아리마 온천 한국어 가이드 투어",
+          "url": "https://3ha.in/r/1018200",
+          "lat": 34.79806,
+          "lng": 135.2475
+        },
+        {
+          "title": "우메다 스카이 빌딩 & 공중정원 전망대 티켓 (35861)",
+          "url": "https://3ha.in/r/935384"
+        },
+        {
+          "title": "오사카성 천수각",
+          "url": "https://3ha.in/r/920475"
+        },
+        {
+          "title": "오사카 가이유칸 입장권",
+          "url": "https://3ha.in/r/824214",
+          "lat": 34.6545,
+          "lng": 135.4289
+        },
+        {
+          "title": "하루카스 300 전망대 티켓",
+          "url": "https://3ha.in/r/795769",
+          "lat": 34.645769,
+          "lng": 135.514007
+        },
+        {
+          "title": "유니버설 스튜디오 재팬 입장권",
+          "url": "https://3ha.in/r/756956",
+          "lat": 34.665639,
+          "lng": 135.432453
+        }
+      ]
+    },
     "hongkong": {
       "name": "홍콩",
       "center": [
@@ -1113,172 +1285,6 @@ window.DATA = {
         {
           "title": "한국어 가이드 - 한국어 하롱베이 일일 크루즈 투어 (한국어 가이드) (145733)",
           "url": "https://3ha.in/r/1000197"
-        }
-      ]
-    },
-    "osaka": {
-      "name": "오사카",
-      "center": [
-        34.6937,
-        135.5023
-      ],
-      "zoom": 12,
-      "info": [
-        {
-          "title": "오사카에서 나라 가는 법, 긴테쓰·JR·버스 요금 비교",
-          "url": "https://blog.naver.com/gilbomm/224509207965"
-        },
-        {
-          "title": "오사카에서 교토 가는 법, JR·한큐·케이한 시간·요금 비교",
-          "url": "https://blog.naver.com/gilbomm/224506581918"
-        },
-        {
-          "title": "간사이 공항에서 오사카·교토 가는 법, 하루카·라피트·버스 비교",
-          "url": "https://blog.naver.com/gilbomm/224473717344"
-        },
-        {
-          "title": "오사카 시내에서 유니버설 스튜디오 재팬 가는 법, JR·난바·버스",
-          "url": "https://blog.naver.com/gilbomm/224443806446"
-        },
-        {
-          "title": "간사이 공항 난바 라피트 티켓 예약, 좌석 지정·가격 안내",
-          "url": "https://blog.naver.com/gilbomm/224438563935"
-        },
-        {
-          "title": "오사카 주유패스 1일권·2일권 비교, 이용 가능 시설·교통 범위·사용법 총정리",
-          "url": "https://blog.naver.com/gilbomm/224431683297"
-        }
-      ],
-      "food": [
-        {
-          "title": "도톤보리 푸드투어·쿠킹클래스 비교",
-          "url": "https://blog.naver.com/gilbomm/224474212520",
-          "lat": 34.6687,
-          "lng": 135.5013
-        },
-        {
-          "title": "오사카 신세카이 맛집 TOP5",
-          "url": "https://blog.naver.com/gilbomm/224464163231",
-          "lat": 34.6525,
-          "lng": 135.5063
-        },
-        {
-          "title": "오사카 우메다 맛집 TOP5",
-          "url": "https://blog.naver.com/gilbomm/224453700982",
-          "lat": 34.7025,
-          "lng": 135.4959
-        },
-        {
-          "title": "도톤보리 맛집 TOP5",
-          "url": "https://blog.naver.com/gilbomm/224444558832",
-          "lat": 34.668533,
-          "lng": 135.503204
-        }
-      ],
-      "hotel": [
-        {
-          "title": "카락사 호텔 그란데 신오사카 타워 (hotelId 38417216)",
-          "url": "https://3ha.in/r/1046507"
-        },
-        {
-          "title": "도큐 스테이 오사카 혼마치 (hotelId 44640804)",
-          "url": "https://3ha.in/r/1024095"
-        },
-        {
-          "title": "쉐라톤 미야코 호텔 오사카",
-          "url": "https://3ha.in/r/1012912",
-          "lat": 34.6655034,
-          "lng": 135.520326
-        },
-        {
-          "title": "인터컨티넨탈 오사카 바이 IHG",
-          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=445436"
-        },
-        {
-          "title": "리츠칼튼 오사카",
-          "url": "https://3ha.in/r/985247"
-        },
-        {
-          "title": "힐튼 오사카",
-          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=43099",
-          "lat": 34.699804,
-          "lng": 135.495207
-        },
-        {
-          "title": "세인트 레지스 오사카",
-          "url": "https://3ha.in/r/888716"
-        },
-        {
-          "title": "시타딘스 난바 오사카",
-          "url": "https://3ha.in/r/891578"
-        },
-        {
-          "title": "콘래드 오사카",
-          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=2190881",
-          "lat": 34.6933,
-          "lng": 135.4925
-        },
-        {
-          "title": "호텔 한큐 레스파이어 오사카",
-          "url": "https://3ha.in/r/795695",
-          "lat": 34.704587,
-          "lng": 135.496012
-        },
-        {
-          "title": "더 파크 프런트 호텔 앳 USJ",
-          "url": "https://3ha.in/r/782261",
-          "lat": 34.66776,
-          "lng": 135.437197
-        },
-        {
-          "title": "스위소텔 난카이 오사카",
-          "url": "https://3ha.in/r/780362",
-          "lat": 34.664168,
-          "lng": 135.501328
-        },
-        {
-          "title": "크로스 호텔 오사카",
-          "url": "https://3ha.in/r/756851",
-          "lat": 34.669705,
-          "lng": 135.500819
-        }
-      ],
-      "spot": [
-        {
-          "title": "오사카 덴포잔 대관람차 입장권",
-          "url": "https://3ha.in/r/1024075"
-        },
-        {
-          "title": "고베·아리마 온천 한국어 가이드 투어",
-          "url": "https://3ha.in/r/1018200",
-          "lat": 34.79806,
-          "lng": 135.2475
-        },
-        {
-          "title": "우메다 스카이 빌딩 & 공중정원 전망대 티켓 (35861)",
-          "url": "https://3ha.in/r/935384"
-        },
-        {
-          "title": "오사카성 천수각",
-          "url": "https://3ha.in/r/920475"
-        },
-        {
-          "title": "오사카 가이유칸 입장권",
-          "url": "https://3ha.in/r/824214",
-          "lat": 34.6545,
-          "lng": 135.4289
-        },
-        {
-          "title": "하루카스 300 전망대 티켓",
-          "url": "https://3ha.in/r/795769",
-          "lat": 34.645769,
-          "lng": 135.514007
-        },
-        {
-          "title": "유니버설 스튜디오 재팬 입장권",
-          "url": "https://3ha.in/r/756956",
-          "lat": 34.665639,
-          "lng": 135.432453
         }
       ]
     },
