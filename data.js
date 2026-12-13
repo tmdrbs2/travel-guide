@@ -324,6 +324,44 @@ window.DATA = {
     }
   ],
   "cities": {
+    "hochiminh": {
+      "name": "호치민",
+      "center": [
+        10.7769,
+        106.7009
+      ],
+      "zoom": 13,
+      "info": [
+        {
+          "title": "호치민 탄손낫공항에서 시내 가는 법, 택시·그랩·버스 비교",
+          "url": "https://blog.naver.com/gilbomm/224459500799"
+        }
+      ],
+      "food": [
+        {
+          "title": "호치민 1군 시내 맛집 TOP5",
+          "url": "https://blog.naver.com/gilbomm/224459609310",
+          "lat": 10.776,
+          "lng": 106.702
+        }
+      ],
+      "hotel": [
+        {
+          "title": "카라벨 사이공",
+          "url": "https://3ha.in/r/774630",
+          "lat": 10.776148,
+          "lng": 106.70361
+        }
+      ],
+      "spot": [
+        {
+          "title": "호치민 구찌 터널 한국어 가이드 투어",
+          "url": "https://3ha.in/r/1067569",
+          "lat": 11.15,
+          "lng": 106.462
+        }
+      ]
+    },
     "kyoto": {
       "name": "교토",
       "center": [
@@ -2691,37 +2729,6 @@ window.DATA = {
           "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=4454071",
           "lat": 40.42,
           "lng": -3.705
-        }
-      ],
-      "spot": []
-    },
-    "hochiminh": {
-      "name": "호치민",
-      "center": [
-        10.7769,
-        106.7009
-      ],
-      "zoom": 13,
-      "info": [
-        {
-          "title": "호치민 탄손낫공항에서 시내 가는 법, 택시·그랩·버스 비교",
-          "url": "https://blog.naver.com/gilbomm/224459500799"
-        }
-      ],
-      "food": [
-        {
-          "title": "호치민 1군 시내 맛집 TOP5",
-          "url": "https://blog.naver.com/gilbomm/224459609310",
-          "lat": 10.776,
-          "lng": 106.702
-        }
-      ],
-      "hotel": [
-        {
-          "title": "카라벨 사이공",
-          "url": "https://3ha.in/r/774630",
-          "lat": 10.776148,
-          "lng": 106.70361
         }
       ],
       "spot": []
