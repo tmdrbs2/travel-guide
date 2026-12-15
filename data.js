@@ -407,6 +407,10 @@ window.DATA = {
       ],
       "hotel": [
         {
+          "title": "그랜드 하얏트 도쿄 (688554)",
+          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=2081617"
+        },
+        {
           "title": "안다즈 도쿄 토라노몬 힐스",
           "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=567347",
           "lat": 35.6672,
