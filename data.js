@@ -375,6 +375,12 @@ window.DATA = {
       ],
       "food": [
         {
+          "title": "우에노·아메요코 맛집 TOP5",
+          "url": "https://blog.naver.com/gilbomm/224516384272",
+          "lat": 35.7105,
+          "lng": 139.7748
+        },
+        {
           "title": "이케부쿠로 맛집 TOP5",
           "url": "https://blog.naver.com/gilbomm/224514011135",
           "lat": 35.7295,
