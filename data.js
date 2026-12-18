@@ -413,6 +413,10 @@ window.DATA = {
       ],
       "hotel": [
         {
+          "title": "도쿄역 마루노우치 호텔 TOP3 팰리스·스테이션 호텔·샹그릴라",
+          "url": "https://blog.naver.com/gilbomm/224521069231"
+        },
+        {
           "title": "그랜드 하얏트 도쿄",
           "url": "https://blog.naver.com/gilbomm/224517926881",
           "lat": 35.66,
