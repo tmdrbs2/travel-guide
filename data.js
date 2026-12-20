@@ -333,6 +333,10 @@ window.DATA = {
       "zoom": 11,
       "info": [
         {
+          "title": "도쿄 짐 보관·코인로커·공항 짐 배송",
+          "url": "https://blog.naver.com/gilbomm/224523464314"
+        },
+        {
           "title": "도쿄 디즈니리조트 가는 법",
           "url": "https://blog.naver.com/gilbomm/224510572980"
         },
