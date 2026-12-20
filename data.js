@@ -417,6 +417,12 @@ window.DATA = {
       ],
       "hotel": [
         {
+          "title": "도쿄 시나가와역 호텔 TOP3",
+          "url": "https://3ha.in/r/1126434",
+          "lat": 35.6285,
+          "lng": 139.7388
+        },
+        {
           "title": "도쿄역 마루노우치 호텔 TOP3 팰리스·스테이션 호텔·샹그릴라",
           "url": "https://blog.naver.com/gilbomm/224521069231"
         },
