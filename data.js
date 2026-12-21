@@ -324,6 +324,174 @@ window.DATA = {
     }
   ],
   "cities": {
+    "bangkok": {
+      "name": "방콕",
+      "center": [
+        13.7466,
+        100.5393
+      ],
+      "zoom": 12,
+      "info": [
+        {
+          "title": "방콕 돈므앙 공항에서 시내 가는 법, 버스·열차·택시 비교",
+          "url": "https://blog.naver.com/gilbomm/224499019474"
+        },
+        {
+          "title": "방콕 BTS·MRT 이용법, 표 종류·래빗 카드·MRT 결제",
+          "url": "https://blog.naver.com/gilbomm/224473779138"
+        },
+        {
+          "title": "방콕 수완나품 공항에서 시내 가는 법 공항철도·버스·그랩·택시",
+          "url": "https://blog.naver.com/gilbomm/224444187302"
+        },
+        {
+          "title": "태국 입국신고서 TDAC 작성 방법, 도착 3일 전 온라인 제출 순서",
+          "url": "https://blog.naver.com/gilbomm/224438253356"
+        }
+      ],
+      "food": [
+        {
+          "title": "방콕 야오와랏 맛집 TOP5",
+          "url": "https://blog.naver.com/gilbomm/224464086289",
+          "lat": 13.74,
+          "lng": 100.51
+        }
+      ],
+      "hotel": [
+        {
+          "title": "방콕 실롬·사톤 호텔 TOP3",
+          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=286835"
+        },
+        {
+          "title": "방콕 리버사이드 호텔 TOP3 페닌슐라·만다린·아바니",
+          "url": "https://blog.naver.com/gilbomm/224507897333"
+        },
+        {
+          "title": "방콕 아속·수쿰윗 호텔 TOP3",
+          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=10697"
+        },
+        {
+          "title": "센타라 그랜드 앳 센트럴월드",
+          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=108196"
+        },
+        {
+          "title": "방콕 실롬 타이 쿠킹 클래스 (3965)",
+          "url": "https://3ha.in/r/924696"
+        },
+        {
+          "title": "시암 켐핀스키 호텔 방콕",
+          "url": "https://3ha.in/r/888692",
+          "lat": 13.7469,
+          "lng": 100.5348
+        },
+        {
+          "title": "만다린 오리엔탈 방콕",
+          "url": "https://3ha.in/r/836336",
+          "lat": 13.7236,
+          "lng": 100.5147
+        },
+        {
+          "title": "아바니+ 리버사이드 방콕",
+          "url": "https://3ha.in/r/795696",
+          "lat": 13.705025,
+          "lng": 100.491371
+        },
+        {
+          "title": "빠툼완 프린세스 호텔",
+          "url": "https://3ha.in/r/782251",
+          "lat": 13.743459,
+          "lng": 100.529695
+        },
+        {
+          "title": "그랜드 센터 포인트 터미널 21",
+          "url": "https://3ha.in/r/780367",
+          "lat": 13.738245,
+          "lng": 100.560731
+        },
+        {
+          "title": "방콕 BTS역 근처 호텔 TOP5",
+          "url": "https://3ha.in/r/757173",
+          "lat": 13.745625,
+          "lng": 100.534213
+        },
+        {
+          "title": "센타라 그랜드 앳 센트럴월드",
+          "url": "https://3ha.in/r/756923",
+          "lat": 13.747523,
+          "lng": 100.538361
+        }
+      ],
+      "spot": [
+        {
+          "title": "방콕 무앙보란 고대 도시 투어 (한국어 개인 투어 옵션)",
+          "url": "https://3ha.in/r/1133467",
+          "lat": 13.5395087,
+          "lng": 100.6232351
+        },
+        {
+          "title": "방콕 암파와 수상시장 투어 한국어 가이드",
+          "url": "https://3ha.in/r/1111015",
+          "lat": 13.425779,
+          "lng": 99.955303
+        },
+        {
+          "title": "방콕 짜오프라야 보트 타는 법",
+          "url": "https://3ha.in/r/1111008",
+          "lat": 13.7189,
+          "lng": 100.5139
+        },
+        {
+          "title": "방콕 라차담넌 스타디움 무에타이 경기 공식 티켓 (92826)",
+          "url": "https://3ha.in/r/1100790"
+        },
+        {
+          "title": "방콕 타이 마사지·온천 3곳 비교",
+          "url": "https://3ha.in/r/1100797",
+          "lat": 13.744377,
+          "lng": 100.542958
+        },
+        {
+          "title": "씨라이프 오션월드 방콕 입장권",
+          "url": "https://3ha.in/r/1046481",
+          "lat": 13.7461,
+          "lng": 100.5347
+        },
+        {
+          "title": "방콕 칼립소 카바레 쇼 티켓 (361)",
+          "url": "https://3ha.in/r/1012889"
+        },
+        {
+          "title": "방콕 사파리 월드 티켓 (365)",
+          "url": "https://3ha.in/r/1006274"
+        },
+        {
+          "title": "방콕 마하나콘 스카이워크 입장권 (16870)",
+          "url": "https://3ha.in/r/1000203"
+        },
+        {
+          "title": "[아속 출발] 담넌사두억 수상시장+위험한 기찻길 시장 반일투어 한국어 가이드 (75892)",
+          "url": "https://3ha.in/r/964210"
+        },
+        {
+          "title": "방콕 왕궁·사원 투어",
+          "url": "https://3ha.in/r/857118",
+          "lat": 13.75,
+          "lng": 100.4913
+        },
+        {
+          "title": "아유타야 당일 투어",
+          "url": "https://3ha.in/r/836674",
+          "lat": 14.357,
+          "lng": 100.56
+        },
+        {
+          "title": "짜오프라야 디너 크루즈",
+          "url": "https://3ha.in/r/823938",
+          "lat": 13.704,
+          "lng": 100.503
+        }
+      ]
+    },
     "hongkong": {
       "name": "홍콩",
       "center": [
@@ -1089,168 +1257,6 @@ window.DATA = {
           "url": "https://3ha.in/r/1067569",
           "lat": 11.15,
           "lng": 106.462
-        }
-      ]
-    },
-    "bangkok": {
-      "name": "방콕",
-      "center": [
-        13.7466,
-        100.5393
-      ],
-      "zoom": 12,
-      "info": [
-        {
-          "title": "방콕 돈므앙 공항에서 시내 가는 법, 버스·열차·택시 비교",
-          "url": "https://blog.naver.com/gilbomm/224499019474"
-        },
-        {
-          "title": "방콕 BTS·MRT 이용법, 표 종류·래빗 카드·MRT 결제",
-          "url": "https://blog.naver.com/gilbomm/224473779138"
-        },
-        {
-          "title": "방콕 수완나품 공항에서 시내 가는 법 공항철도·버스·그랩·택시",
-          "url": "https://blog.naver.com/gilbomm/224444187302"
-        },
-        {
-          "title": "태국 입국신고서 TDAC 작성 방법, 도착 3일 전 온라인 제출 순서",
-          "url": "https://blog.naver.com/gilbomm/224438253356"
-        }
-      ],
-      "food": [
-        {
-          "title": "방콕 야오와랏 맛집 TOP5",
-          "url": "https://blog.naver.com/gilbomm/224464086289",
-          "lat": 13.74,
-          "lng": 100.51
-        }
-      ],
-      "hotel": [
-        {
-          "title": "방콕 실롬·사톤 호텔 TOP3",
-          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=286835"
-        },
-        {
-          "title": "방콕 리버사이드 호텔 TOP3 페닌슐라·만다린·아바니",
-          "url": "https://blog.naver.com/gilbomm/224507897333"
-        },
-        {
-          "title": "방콕 아속·수쿰윗 호텔 TOP3",
-          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=10697"
-        },
-        {
-          "title": "센타라 그랜드 앳 센트럴월드",
-          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=108196"
-        },
-        {
-          "title": "방콕 실롬 타이 쿠킹 클래스 (3965)",
-          "url": "https://3ha.in/r/924696"
-        },
-        {
-          "title": "시암 켐핀스키 호텔 방콕",
-          "url": "https://3ha.in/r/888692",
-          "lat": 13.7469,
-          "lng": 100.5348
-        },
-        {
-          "title": "만다린 오리엔탈 방콕",
-          "url": "https://3ha.in/r/836336",
-          "lat": 13.7236,
-          "lng": 100.5147
-        },
-        {
-          "title": "아바니+ 리버사이드 방콕",
-          "url": "https://3ha.in/r/795696",
-          "lat": 13.705025,
-          "lng": 100.491371
-        },
-        {
-          "title": "빠툼완 프린세스 호텔",
-          "url": "https://3ha.in/r/782251",
-          "lat": 13.743459,
-          "lng": 100.529695
-        },
-        {
-          "title": "그랜드 센터 포인트 터미널 21",
-          "url": "https://3ha.in/r/780367",
-          "lat": 13.738245,
-          "lng": 100.560731
-        },
-        {
-          "title": "방콕 BTS역 근처 호텔 TOP5",
-          "url": "https://3ha.in/r/757173",
-          "lat": 13.745625,
-          "lng": 100.534213
-        },
-        {
-          "title": "센타라 그랜드 앳 센트럴월드",
-          "url": "https://3ha.in/r/756923",
-          "lat": 13.747523,
-          "lng": 100.538361
-        }
-      ],
-      "spot": [
-        {
-          "title": "방콕 암파와 수상시장 투어 한국어 가이드",
-          "url": "https://3ha.in/r/1111015",
-          "lat": 13.425779,
-          "lng": 99.955303
-        },
-        {
-          "title": "방콕 짜오프라야 보트 타는 법",
-          "url": "https://3ha.in/r/1111008",
-          "lat": 13.7189,
-          "lng": 100.5139
-        },
-        {
-          "title": "방콕 라차담넌 스타디움 무에타이 경기 공식 티켓 (92826)",
-          "url": "https://3ha.in/r/1100790"
-        },
-        {
-          "title": "방콕 타이 마사지·온천 3곳 비교",
-          "url": "https://3ha.in/r/1100797",
-          "lat": 13.744377,
-          "lng": 100.542958
-        },
-        {
-          "title": "씨라이프 오션월드 방콕 입장권",
-          "url": "https://3ha.in/r/1046481",
-          "lat": 13.7461,
-          "lng": 100.5347
-        },
-        {
-          "title": "방콕 칼립소 카바레 쇼 티켓 (361)",
-          "url": "https://3ha.in/r/1012889"
-        },
-        {
-          "title": "방콕 사파리 월드 티켓 (365)",
-          "url": "https://3ha.in/r/1006274"
-        },
-        {
-          "title": "방콕 마하나콘 스카이워크 입장권 (16870)",
-          "url": "https://3ha.in/r/1000203"
-        },
-        {
-          "title": "[아속 출발] 담넌사두억 수상시장+위험한 기찻길 시장 반일투어 한국어 가이드 (75892)",
-          "url": "https://3ha.in/r/964210"
-        },
-        {
-          "title": "방콕 왕궁·사원 투어",
-          "url": "https://3ha.in/r/857118",
-          "lat": 13.75,
-          "lng": 100.4913
-        },
-        {
-          "title": "아유타야 당일 투어",
-          "url": "https://3ha.in/r/836674",
-          "lat": 14.357,
-          "lng": 100.56
-        },
-        {
-          "title": "짜오프라야 디너 크루즈",
-          "url": "https://3ha.in/r/823938",
-          "lat": 13.704,
-          "lng": 100.503
         }
       ]
     },
