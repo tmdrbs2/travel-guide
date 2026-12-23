@@ -324,6 +324,42 @@ window.DATA = {
     }
   ],
   "cities": {
+    "kualalumpur": {
+      "name": "쿠알라룸푸르",
+      "center": [
+        3.1579,
+        101.7116
+      ],
+      "zoom": 13,
+      "info": [],
+      "food": [
+        {
+          "title": "쿠알라룸푸르 잘란 알로 맛집 TOP5",
+          "url": "https://blog.naver.com/gilbomm/224473793415",
+          "lat": 3.1458,
+          "lng": 101.7084
+        }
+      ],
+      "hotel": [
+        {
+          "title": "트레이더스 호텔 쿠알라룸푸르",
+          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=337419"
+        },
+        {
+          "title": "만다린 오리엔탈 쿠알라룸푸르",
+          "url": "https://3ha.in/r/824029",
+          "lat": 3.1565,
+          "lng": 101.7127
+        },
+        {
+          "title": "그랜드 하얏트 쿠알라룸푸르",
+          "url": "https://3ha.in/r/774640",
+          "lat": 3.153611,
+          "lng": 101.712137
+        }
+      ],
+      "spot": []
+    },
     "hochiminh": {
       "name": "호치민",
       "center": [
@@ -2551,38 +2587,6 @@ window.DATA = {
           "lng": 55.2744
         }
       ]
-    },
-    "kualalumpur": {
-      "name": "쿠알라룸푸르",
-      "center": [
-        3.1579,
-        101.7116
-      ],
-      "zoom": 13,
-      "info": [],
-      "food": [
-        {
-          "title": "쿠알라룸푸르 잘란 알로 맛집 TOP5",
-          "url": "https://blog.naver.com/gilbomm/224473793415",
-          "lat": 3.1458,
-          "lng": 101.7084
-        }
-      ],
-      "hotel": [
-        {
-          "title": "만다린 오리엔탈 쿠알라룸푸르",
-          "url": "https://3ha.in/r/824029",
-          "lat": 3.1565,
-          "lng": 101.7127
-        },
-        {
-          "title": "그랜드 하얏트 쿠알라룸푸르",
-          "url": "https://3ha.in/r/774640",
-          "lat": 3.153611,
-          "lng": 101.712137
-        }
-      ],
-      "spot": []
     },
     "losangeles": {
       "name": "로스앤젤레스",
