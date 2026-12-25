@@ -324,6 +324,37 @@ window.DATA = {
     }
   ],
   "cities": {
+    "nagoya": {
+      "name": "나고야",
+      "center": [
+        35.1815,
+        136.9066
+      ],
+      "zoom": 12,
+      "info": [
+        {
+          "title": "센트레아 공항에서 나고야역 가는 법, 열차·버스·택시",
+          "url": "https://blog.naver.com/gilbomm/224530051781"
+        }
+      ],
+      "food": [
+        {
+          "title": "나고야 맛집 TOP5",
+          "url": "https://blog.naver.com/gilbomm/224454857913",
+          "lat": 35.1709,
+          "lng": 136.8815
+        }
+      ],
+      "hotel": [
+        {
+          "title": "나고야 메리어트 아소시아 호텔",
+          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=6984",
+          "lat": 35.1706,
+          "lng": 136.8816
+        }
+      ],
+      "spot": []
+    },
     "danang": {
       "name": "다낭",
       "center": [
@@ -3065,32 +3096,6 @@ window.DATA = {
           "lng": 139.6985
         }
       ]
-    },
-    "nagoya": {
-      "name": "나고야",
-      "center": [
-        35.1815,
-        136.9066
-      ],
-      "zoom": 12,
-      "info": [],
-      "food": [
-        {
-          "title": "나고야 맛집 TOP5",
-          "url": "https://blog.naver.com/gilbomm/224454857913",
-          "lat": 35.1709,
-          "lng": 136.8815
-        }
-      ],
-      "hotel": [
-        {
-          "title": "나고야 메리어트 아소시아 호텔",
-          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=6984",
-          "lat": 35.1706,
-          "lng": 136.8816
-        }
-      ],
-      "spot": []
     },
     "toronto": {
       "name": "토론토",
