@@ -324,6 +324,42 @@ window.DATA = {
     }
   ],
   "cities": {
+    "nhatrang": {
+      "name": "나트랑",
+      "center": [
+        12.2388,
+        109.1967
+      ],
+      "zoom": 12,
+      "info": [],
+      "food": [],
+      "hotel": [
+        {
+          "title": "빈펄 리조트 나트랑",
+          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=65153",
+          "lat": 12.224533,
+          "lng": 109.239683
+        },
+        {
+          "title": "쉐라톤 나트랑 호텔 & 스파",
+          "url": "https://3ha.in/r/757140",
+          "lat": 12.246256,
+          "lng": 109.19588
+        }
+      ],
+      "spot": [
+        {
+          "title": "한국어 가이드 나트랑 시내 오전 오후 반나절 투어",
+          "url": "https://3ha.in/r/1198306"
+        },
+        {
+          "title": "나트랑 빈원더스 입장권",
+          "url": "https://3ha.in/r/795765",
+          "lat": 12.217396,
+          "lng": 109.241218
+        }
+      ]
+    },
     "hanoi": {
       "name": "하노이",
       "center": [
@@ -3438,38 +3474,6 @@ window.DATA = {
         }
       ],
       "spot": []
-    },
-    "nhatrang": {
-      "name": "나트랑",
-      "center": [
-        12.2388,
-        109.1967
-      ],
-      "zoom": 12,
-      "info": [],
-      "food": [],
-      "hotel": [
-        {
-          "title": "빈펄 리조트 나트랑",
-          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=65153",
-          "lat": 12.224533,
-          "lng": 109.239683
-        },
-        {
-          "title": "쉐라톤 나트랑 호텔 & 스파",
-          "url": "https://3ha.in/r/757140",
-          "lat": 12.246256,
-          "lng": 109.19588
-        }
-      ],
-      "spot": [
-        {
-          "title": "나트랑 빈원더스 입장권",
-          "url": "https://3ha.in/r/795765",
-          "lat": 12.217396,
-          "lng": 109.241218
-        }
-      ]
     },
     "guam": {
       "name": "괌",
