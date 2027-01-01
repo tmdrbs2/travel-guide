@@ -324,6 +324,37 @@ window.DATA = {
     }
   ],
   "cities": {
+    "phuket": {
+      "name": "푸켓",
+      "center": [
+        7.8804,
+        98.3923
+      ],
+      "zoom": 11,
+      "info": [
+        {
+          "title": "푸켓 공항에서 시내·해변 가는 법, 스마트버스·택시·그랩 비교",
+          "url": "https://blog.naver.com/gilbomm/224538909770"
+        }
+      ],
+      "food": [],
+      "hotel": [
+        {
+          "title": "센타라 그랜드 비치 리조트 푸켓",
+          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=237219",
+          "lat": 7.8447,
+          "lng": 98.2976
+        }
+      ],
+      "spot": [
+        {
+          "title": "푸켓 피피섬 스피드보트 투어",
+          "url": "https://3ha.in/r/843191",
+          "lat": 7.6781,
+          "lng": 98.7667
+        }
+      ]
+    },
     "okinawa": {
       "name": "오키나와",
       "center": [
@@ -2912,32 +2943,6 @@ window.DATA = {
         }
       ],
       "spot": []
-    },
-    "phuket": {
-      "name": "푸켓",
-      "center": [
-        7.8804,
-        98.3923
-      ],
-      "zoom": 11,
-      "info": [],
-      "food": [],
-      "hotel": [
-        {
-          "title": "센타라 그랜드 비치 리조트 푸켓",
-          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=237219",
-          "lat": 7.8447,
-          "lng": 98.2976
-        }
-      ],
-      "spot": [
-        {
-          "title": "푸켓 피피섬 스피드보트 투어",
-          "url": "https://3ha.in/r/843191",
-          "lat": 7.6781,
-          "lng": 98.7667
-        }
-      ]
     },
     "cancun": {
       "name": "칸쿤",
