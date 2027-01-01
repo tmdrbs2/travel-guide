@@ -348,6 +348,10 @@ window.DATA = {
       ],
       "spot": [
         {
+          "title": "푸켓 시암 니라밋 쇼 티켓 (295)",
+          "url": "https://3ha.in/r/1222110"
+        },
+        {
           "title": "푸켓 피피섬 스피드보트 투어",
           "url": "https://3ha.in/r/843191",
           "lat": 7.6781,
