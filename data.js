@@ -324,155 +324,6 @@ window.DATA = {
     }
   ],
   "cities": {
-    "phuket": {
-      "name": "푸켓",
-      "center": [
-        7.8804,
-        98.3923
-      ],
-      "zoom": 11,
-      "info": [
-        {
-          "title": "푸켓 공항에서 시내·해변 가는 법, 스마트버스·택시·그랩 비교",
-          "url": "https://blog.naver.com/gilbomm/224538909770"
-        }
-      ],
-      "food": [],
-      "hotel": [
-        {
-          "title": "센타라 그랜드 비치 리조트 푸켓",
-          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=237219",
-          "lat": 7.8447,
-          "lng": 98.2976
-        }
-      ],
-      "spot": [
-        {
-          "title": "푸켓 시암 니라밋 쇼 티켓 (295)",
-          "url": "https://3ha.in/r/1222110"
-        },
-        {
-          "title": "푸켓 피피섬 스피드보트 투어",
-          "url": "https://3ha.in/r/843191",
-          "lat": 7.6781,
-          "lng": 98.7667
-        }
-      ]
-    },
-    "okinawa": {
-      "name": "오키나와",
-      "center": [
-        26.3344,
-        127.8056
-      ],
-      "zoom": 10,
-      "info": [
-        {
-          "title": "나하공항에서 시내 가는 법, 유이레일·버스·택시",
-          "url": "https://blog.naver.com/gilbomm/224533570608"
-        },
-        {
-          "title": "오키나와 렌터카 빌리는 법, 국제면허·공항 셔틀·ETC·반납",
-          "url": "https://blog.naver.com/gilbomm/224504615830"
-        },
-        {
-          "title": "오키나와 유이레일 이용법, 1일권·OKICA·시각표",
-          "url": "https://blog.naver.com/gilbomm/224487624200"
-        }
-      ],
-      "food": [
-        {
-          "title": "오키나와 국제거리 맛집 TOP5",
-          "url": "https://blog.naver.com/gilbomm/224507917980",
-          "lat": 26.2162,
-          "lng": 127.6886
-        }
-      ],
-      "hotel": [
-        {
-          "title": "호텔 몬토레 오키나와 스파 앤 리조트 (hotelId 1005498)",
-          "url": "https://3ha.in/r/1222129"
-        },
-        {
-          "title": "더 부세나 테라스",
-          "url": "https://3ha.in/r/1100787",
-          "lat": 26.5404329,
-          "lng": 127.9357986
-        },
-        {
-          "title": "할레쿨라니 오키나와",
-          "url": "https://3ha.in/r/1038624",
-          "lat": 26.5266077,
-          "lng": 127.9231629
-        },
-        {
-          "title": "베셀 호텔 캄파나 오키나와 (705561)",
-          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=583663"
-        },
-        {
-          "title": "힐튼 오키나와 차탄 리조트",
-          "url": "https://3ha.in/r/762032",
-          "lat": 26.318669,
-          "lng": 127.75485
-        }
-      ],
-      "spot": [
-        {
-          "title": "케라마 제도 스노클링",
-          "url": "https://3ha.in/r/1214974",
-          "lat": 26.2,
-          "lng": 127.33
-        },
-        {
-          "title": "네오 파크 오키나와 입장권 (액티비티 1657)",
-          "url": "https://3ha.in/r/1161230"
-        },
-        {
-          "title": "오키나와 류큐무라 입장권 (액티비티 13427)",
-          "url": "https://3ha.in/r/1151511"
-        },
-        {
-          "title": "나고 파인애플 파크",
-          "url": "https://3ha.in/r/1061739",
-          "lat": 26.6164971,
-          "lng": 127.9695744
-        },
-        {
-          "title": "오키나와 모비딕 선셋 크루즈",
-          "url": "https://3ha.in/r/1056178",
-          "lat": 26.2106192,
-          "lng": 127.6703317
-        },
-        {
-          "title": "DMM 카리유시 수족관 입장권",
-          "url": "https://3ha.in/r/1031455",
-          "lat": 26.156388,
-          "lng": 127.650678
-        },
-        {
-          "title": "오키나와 북부 한국어 가이드 버스투어",
-          "url": "https://blog.naver.com/gilbomm/224506611822"
-        },
-        {
-          "title": "오키나와 월드 교쿠센도",
-          "url": "https://3ha.in/r/1012882",
-          "lat": 26.1404807,
-          "lng": 127.7489447
-        },
-        {
-          "title": "오키나와 푸른동굴 스노클링 체험 3곳 비교",
-          "url": "https://3ha.in/r/1006276",
-          "lat": 26.4426,
-          "lng": 127.7735
-        },
-        {
-          "title": "츄라우미 수족관",
-          "url": "https://3ha.in/r/839142",
-          "lat": 26.6942,
-          "lng": 127.8779
-        }
-      ]
-    },
     "tokyo": {
       "name": "도쿄",
       "center": [
@@ -579,6 +430,10 @@ window.DATA = {
         }
       ],
       "hotel": [
+        {
+          "title": "게이오 플라자 호텔 도쿄",
+          "url": "https://blog.naver.com/gilbomm/224538922392"
+        },
         {
           "title": "이케부쿠로역 호텔 TOP3",
           "url": "https://3ha.in/r/1214980"
@@ -780,6 +635,155 @@ window.DATA = {
           "url": "https://3ha.in/r/761099",
           "lat": 35.658379,
           "lng": 139.702216
+        }
+      ]
+    },
+    "phuket": {
+      "name": "푸켓",
+      "center": [
+        7.8804,
+        98.3923
+      ],
+      "zoom": 11,
+      "info": [
+        {
+          "title": "푸켓 공항에서 시내·해변 가는 법, 스마트버스·택시·그랩 비교",
+          "url": "https://blog.naver.com/gilbomm/224538909770"
+        }
+      ],
+      "food": [],
+      "hotel": [
+        {
+          "title": "센타라 그랜드 비치 리조트 푸켓",
+          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=237219",
+          "lat": 7.8447,
+          "lng": 98.2976
+        }
+      ],
+      "spot": [
+        {
+          "title": "푸켓 시암 니라밋 쇼 티켓 (295)",
+          "url": "https://3ha.in/r/1222110"
+        },
+        {
+          "title": "푸켓 피피섬 스피드보트 투어",
+          "url": "https://3ha.in/r/843191",
+          "lat": 7.6781,
+          "lng": 98.7667
+        }
+      ]
+    },
+    "okinawa": {
+      "name": "오키나와",
+      "center": [
+        26.3344,
+        127.8056
+      ],
+      "zoom": 10,
+      "info": [
+        {
+          "title": "나하공항에서 시내 가는 법, 유이레일·버스·택시",
+          "url": "https://blog.naver.com/gilbomm/224533570608"
+        },
+        {
+          "title": "오키나와 렌터카 빌리는 법, 국제면허·공항 셔틀·ETC·반납",
+          "url": "https://blog.naver.com/gilbomm/224504615830"
+        },
+        {
+          "title": "오키나와 유이레일 이용법, 1일권·OKICA·시각표",
+          "url": "https://blog.naver.com/gilbomm/224487624200"
+        }
+      ],
+      "food": [
+        {
+          "title": "오키나와 국제거리 맛집 TOP5",
+          "url": "https://blog.naver.com/gilbomm/224507917980",
+          "lat": 26.2162,
+          "lng": 127.6886
+        }
+      ],
+      "hotel": [
+        {
+          "title": "호텔 몬토레 오키나와 스파 앤 리조트 (hotelId 1005498)",
+          "url": "https://3ha.in/r/1222129"
+        },
+        {
+          "title": "더 부세나 테라스",
+          "url": "https://3ha.in/r/1100787",
+          "lat": 26.5404329,
+          "lng": 127.9357986
+        },
+        {
+          "title": "할레쿨라니 오키나와",
+          "url": "https://3ha.in/r/1038624",
+          "lat": 26.5266077,
+          "lng": 127.9231629
+        },
+        {
+          "title": "베셀 호텔 캄파나 오키나와 (705561)",
+          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1977467&hl=ko-kr&hid=583663"
+        },
+        {
+          "title": "힐튼 오키나와 차탄 리조트",
+          "url": "https://3ha.in/r/762032",
+          "lat": 26.318669,
+          "lng": 127.75485
+        }
+      ],
+      "spot": [
+        {
+          "title": "케라마 제도 스노클링",
+          "url": "https://3ha.in/r/1214974",
+          "lat": 26.2,
+          "lng": 127.33
+        },
+        {
+          "title": "네오 파크 오키나와 입장권 (액티비티 1657)",
+          "url": "https://3ha.in/r/1161230"
+        },
+        {
+          "title": "오키나와 류큐무라 입장권 (액티비티 13427)",
+          "url": "https://3ha.in/r/1151511"
+        },
+        {
+          "title": "나고 파인애플 파크",
+          "url": "https://3ha.in/r/1061739",
+          "lat": 26.6164971,
+          "lng": 127.9695744
+        },
+        {
+          "title": "오키나와 모비딕 선셋 크루즈",
+          "url": "https://3ha.in/r/1056178",
+          "lat": 26.2106192,
+          "lng": 127.6703317
+        },
+        {
+          "title": "DMM 카리유시 수족관 입장권",
+          "url": "https://3ha.in/r/1031455",
+          "lat": 26.156388,
+          "lng": 127.650678
+        },
+        {
+          "title": "오키나와 북부 한국어 가이드 버스투어",
+          "url": "https://blog.naver.com/gilbomm/224506611822"
+        },
+        {
+          "title": "오키나와 월드 교쿠센도",
+          "url": "https://3ha.in/r/1012882",
+          "lat": 26.1404807,
+          "lng": 127.7489447
+        },
+        {
+          "title": "오키나와 푸른동굴 스노클링 체험 3곳 비교",
+          "url": "https://3ha.in/r/1006276",
+          "lat": 26.4426,
+          "lng": 127.7735
+        },
+        {
+          "title": "츄라우미 수족관",
+          "url": "https://3ha.in/r/839142",
+          "lat": 26.6942,
+          "lng": 127.8779
         }
       ]
     },
